@@ -3,6 +3,8 @@ import RootLayout from "@components/RootLayout";
 
 const App = () => {
   const routerConfig = {
+    enter: "/home",
+    notFound: "/404",
     page: {
       "/login": {
         path: "/login",
@@ -16,6 +18,11 @@ const App = () => {
       },
     },
     content: {
+      "/404": {
+        path: "/404",
+        label: "404页面",
+        loader: () => import("./components/NotFound"),
+      },
       "/home": {
         path: "/home",
         label: "首页",

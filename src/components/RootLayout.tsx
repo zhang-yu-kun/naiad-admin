@@ -1,5 +1,6 @@
 import { Outlet, TabsRouter, useNavigate } from "naiad-router";
 import { PubLayout, WorkThemeProvider } from "work-boost";
+import Wave from "../../public/水波_1755485704.svg";
 
 const RootLayout = () => {
   const navigate = useNavigate();
@@ -35,6 +36,21 @@ const RootLayout = () => {
     <WorkThemeProvider>
       <PubLayout
         menus={menus}
+        LogoContent={
+          <div
+            style={{
+              fontSize: 22,
+              display: "flex",
+              justifyContent: "center",
+              alignItems: "end",
+              marginTop: 10,
+              fontWeight: "bold",
+              color: "#1f1F1F",
+            }}
+          >
+            <img width={40} src={Wave} alt="logo"></img>Naiad
+          </div>
+        }
         TabsContent={<TabsRouter />}
         HeaderContent={
           <p
